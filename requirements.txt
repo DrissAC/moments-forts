@@ -1,0 +1,9 @@
+numpy
+scipy
+librosa
+opencv-python
+moviepy
+imageio-ffmpeg
+customtkinter
+# Tests
+pytest
